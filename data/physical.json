@@ -1,0 +1,31 @@
+{
+  "revision": "2026-12-30.1",
+  "timezone": "America/Denver",
+  "building": {
+    "basis": "Owner report, approximate",
+    "floor_ft2": 2500, "roof_ft2": 3500, "floor_pour_year": 1998,
+    "effective_capacity_kWh_per_K": null, "heat_loss_W_per_K": null
+  },
+  "glazing": {
+    "basis": "Owner report and HOME geometry. Aperture and individual alignment unverified",
+    "count": 26, "width_in": 32, "slope_height_in": 88,
+    "azimuth_true_deg": 165, "tilt_from_horizontal_deg": 64.5,
+    "type": "clear double pane", "front_overhang": false,
+    "planned_zones": {"kitchen":8,"living_room":9,"bathroom":4,"bedroom":5}
+  },
+  "assumptions": {
+    "basis": "Illustrative clear-sky comparison only",
+    "normal_shgc": 0.760, "diffuse_shgc": 0.659, "albedo": 0.20,
+    "iam_b": 0.10, "linke": 2.309, "altitude_m": 1950
+  },
+  "electrical": {
+    "basis": "Solar_PV inventory and earthship-ui array geometry, December 2026",
+    "modules": 12, "module_W": 350, "tilt_from_horizontal_deg": 57.4,
+    "azimuth_true_deg": 165, "battery_count": 4, "nominal_kWh_each": 5.12
+  },
+  "water": {
+    "basis": "Owner estimates, US gallons",
+    "cistern_count": 4, "each_gal": 1200, "reserve_fraction": 0.25,
+    "capture_gal_per_in": 1800, "well_gal_per_min": 5
+  }
+}
